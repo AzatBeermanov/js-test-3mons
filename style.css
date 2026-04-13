@@ -1,0 +1,23 @@
+   body {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 50px;
+        }
+        input {
+            width: 80px;
+            padding: 5px;
+            font-size: 16px;
+            text-align: center;
+        }
+        #result {
+            display: inline-block;
+            width: 40px;
+            font-size: 20px;
+            margin: 0 10px;
+        }
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            font-size: 16px;
+        }
+    
